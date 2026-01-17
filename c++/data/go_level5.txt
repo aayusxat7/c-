@@ -1,0 +1,50 @@
+QUESTION
+Write a Go program that demonstrates slices. Create a slice of integers, add two more numbers, remove one number, and print the final slice.
+
+BUGGY_CODE
+package main
+
+import "fmt"
+
+func main() {
+    numbers := []int{1, 2, 3}
+    
+    // Add numbers
+    numbers = append(numbers, 4)
+    numbers = append(numbers, 5)
+    
+    // Remove number at index 1 (value 2)
+    numbers = append(numbers[:1], numbers[2:]...)
+    
+    fmt.Println("Final numbers slice:", numbers)
+}
+
+EXPECTED_OUTPUT
+Final numbers slice: [1 3 4 5]
+
+SOLUTION
+package main
+
+import "fmt"
+
+func main() {
+    numbers := []int{1, 2, 3}
+    
+    // Add numbers
+    numbers = append(numbers, 4)
+    numbers = append(numbers, 5)
+    
+    // Remove number at index 1 (value 2)
+    numbers = append(numbers[:1], numbers[2:]...)
+    
+    fmt.Println("Final numbers slice:", numbers)
+}
+
+HINT1
+The code looks correct for Go slice operations. Check if there are any syntax issues.
+
+HINT2
+The append function and slice operations are correct. This might be a trick question - the code should work as written.
+
+CONCEPT
+slices

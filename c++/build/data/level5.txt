@@ -1,0 +1,24 @@
+[QUESTION]
+This loop should print numbers from 1 to 5, but it's not working as expected.
+
+[BUGGY_CODE]
+for (int i = 1; i <= 5; i--) {
+    cout << i << " ";
+}
+
+[EXPECTED_OUTPUT]
+1 2 3 4 5 
+
+[SOLUTION]
+for (int i = 1; i <= 5; i++) {
+    cout << i << " ";
+}
+
+[HINT1]
+Check the loop control statement carefully.
+
+[HINT2]
+The loop increment should be i++ to go forward, not i-- which goes backward.
+
+[CONCEPT]
+Wrong loop increment direction

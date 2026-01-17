@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Fail First
+Comment=Learn Programming Through Debugging
+Exec=/opt/FailFirst/FailFirst
+Icon=/opt/FailFirst/fail_first.jpg
+Terminal=false
+Type=Application
+Categories=Development;IDE;Education;
+Keywords=coding;programming;debugging;education;

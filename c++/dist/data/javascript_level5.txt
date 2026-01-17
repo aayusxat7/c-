@@ -1,0 +1,38 @@
+QUESTION
+Write a JavaScript program that demonstrates array operations. Create an array of numbers, add two more numbers, remove one number, and print the final array.
+
+BUGGY_CODE
+let numbers = [1, 2, 3];
+
+// Add numbers
+numbers.push(4);
+numbers.add(5);  // Wrong method
+
+// Remove number
+numbers.splice(numbers.indexOf(2), 1);
+
+console.log("Final numbers array:", numbers);
+
+EXPECTED_OUTPUT
+Final numbers array: [1, 3, 4, 5]
+
+SOLUTION
+let numbers = [1, 2, 3];
+
+// Add numbers
+numbers.push(4);
+numbers.push(5);
+
+// Remove number
+numbers.splice(numbers.indexOf(2), 1);
+
+console.log("Final numbers array:", numbers);
+
+HINT1
+Check the method used to add an item to the array in JavaScript.
+
+HINT2
+The correct method to add an item to a JavaScript array is push(), not add().
+
+CONCEPT
+arrays

@@ -1,0 +1,58 @@
+QUESTION
+Write a Rust program that calculates the area of a rectangle. The program should ask the user for length and width, then calculate and display the area.
+
+BUGGY_CODE
+use std::io;
+
+fn main() {
+    let mut length = String::new();
+    let mut width = String::new();
+    
+    println!("Enter length: ");
+    io::stdin().read_line(&mut length).unwrap();
+    let length: f64 = length.trim().parse().unwrap();
+    
+    println!("Enter width: ");
+    io::stdin().read_line(&mut width).unwrap();
+    let width: f64 = width.trim().parse().unwrap();
+    
+    // Calculate area
+    let area = length + width;
+    
+    println!("The area of the rectangle is: {}", area);
+}
+
+EXPECTED_OUTPUT
+Enter length: 5
+Enter width: 3
+The area of the rectangle is: 15
+
+SOLUTION
+use std::io;
+
+fn main() {
+    let mut length = String::new();
+    let mut width = String::new();
+    
+    println!("Enter length: ");
+    io::stdin().read_line(&mut length).unwrap();
+    let length: f64 = length.trim().parse().unwrap();
+    
+    println!("Enter width: ");
+    io::stdin().read_line(&mut width).unwrap();
+    let width: f64 = width.trim().parse().unwrap();
+    
+    // Calculate area
+    let area = length * width;
+    
+    println!("The area of the rectangle is: {}", area);
+}
+
+HINT1
+Remember that the area of a rectangle is calculated by multiplying length by width, not adding them.
+
+HINT2
+The formula for rectangle area is: Area = Length × Width. Check your calculation operator.
+
+CONCEPT
+variables

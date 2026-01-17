@@ -1,0 +1,40 @@
+QUESTION
+Create a Python program that demonstrates dictionary operations. Create a dictionary to store student information (name, age, grade), update the grade, and print the final dictionary.
+
+BUGGY_CODE
+student = {
+    "name": "Alice",
+    "age": 20,
+    "grade": "B"
+}
+
+# Update grade
+student["grade"] = "A"
+
+# Print dictionary
+print(student.keys())  # Should print values, not keys
+
+EXPECTED_OUTPUT
+{'name': 'Alice', 'age': 20, 'grade': 'A'}
+
+SOLUTION
+student = {
+    "name": "Alice",
+    "age": 20,
+    "grade": "B"
+}
+
+# Update grade
+student["grade"] = "A"
+
+# Print dictionary
+print(student)
+
+HINT1
+Check what you're printing from the dictionary.
+
+HINT2
+To print the entire dictionary, use print(student) or print(student.values()), not print(student.keys()).
+
+CONCEPT
+dictionaries

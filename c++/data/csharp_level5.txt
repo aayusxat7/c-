@@ -1,0 +1,59 @@
+QUESTION
+Write a C# program that demonstrates lists. Create a List<string> of fruits, add two more fruits, remove one fruit, and print the final list.
+
+BUGGY_CODE
+using System;
+using System.Collections.Generic;
+
+class ListDemo {
+    static void Main() {
+        List<string> fruits = new List<string> { "apple", "banana", "orange" };
+        
+        // Add fruits
+        fruits.Add("grape");
+        fruits.add("mango");  // Wrong case
+        
+        // Remove fruit
+        fruits.Remove("banana");
+        
+        Console.WriteLine("Final fruits list:");
+        foreach (string fruit in fruits) {
+            Console.Write(fruit + " ");
+        }
+    }
+}
+
+EXPECTED_OUTPUT
+Final fruits list:
+apple orange grape mango
+
+SOLUTION
+using System;
+using System.Collections.Generic;
+
+class ListDemo {
+    static void Main() {
+        List<string> fruits = new List<string> { "apple", "banana", "orange" };
+        
+        // Add fruits
+        fruits.Add("grape");
+        fruits.Add("mango");
+        
+        // Remove fruit
+        fruits.Remove("banana");
+        
+        Console.WriteLine("Final fruits list:");
+        foreach (string fruit in fruits) {
+            Console.Write(fruit + " ");
+        }
+    }
+}
+
+HINT1
+Check the method name for adding items to a List in C#.
+
+HINT2
+The correct method is Add() with capital A, not add().
+
+CONCEPT
+lists

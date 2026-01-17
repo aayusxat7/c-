@@ -1,0 +1,32 @@
+QUESTION
+Create a JavaScript function that takes two numbers as parameters and returns their sum. The function should be called 'addNumbers' and demonstrate its usage.
+
+BUGGY_CODE
+function addNumbers(a, b) {
+    return a - b;
+}
+
+let x = 5, y = 3;
+let result = addNumbers(x, y);
+console.log(`The sum is: ${result}`);
+
+EXPECTED_OUTPUT
+The sum is: 8
+
+SOLUTION
+function addNumbers(a, b) {
+    return a + b;
+}
+
+let x = 5, y = 3;
+let result = addNumbers(x, y);
+console.log(`The sum is: ${result}`);
+
+HINT1
+Check the operation inside the addNumbers function. Are you really adding the numbers?
+
+HINT2
+The function should return a + b, not a - b. Make sure you're using the correct arithmetic operator.
+
+CONCEPT
+functions

@@ -1,0 +1,70 @@
+QUESTION
+Create a Java class called 'Student' with name and age as private fields. Include public methods to set and get these values, and demonstrate the class usage in main().
+
+BUGGY_CODE
+public class StudentDemo {
+    public static class Student {
+        public String name;
+        public int age;
+        
+        public void setName(String n) {
+            name = n;
+        }
+        
+        public void setAge(int a) {
+            age = a;
+        }
+    }
+    
+    public static void main(String[] args) {
+        Student student = new Student();
+        student.setName("John");
+        student.setAge(20);
+        
+        System.out.println("Student: " + student.name + ", Age: " + student.age);
+    }
+}
+
+EXPECTED_OUTPUT
+Student: John, Age: 20
+
+SOLUTION
+public class StudentDemo {
+    public static class Student {
+        private String name;
+        private int age;
+        
+        public void setName(String n) {
+            name = n;
+        }
+        
+        public void setAge(int a) {
+            age = a;
+        }
+        
+        public String getName() {
+            return name;
+        }
+        
+        public int getAge() {
+            return age;
+        }
+    }
+    
+    public static void main(String[] args) {
+        Student student = new Student();
+        student.setName("John");
+        student.setAge(20);
+        
+        System.out.println("Student: " + student.getName() + ", Age: " + student.getAge());
+    }
+}
+
+HINT1
+The class should follow encapsulation principles. Check the access modifiers for your fields.
+
+HINT2
+Make the fields private and create public getter methods to access them from outside the class.
+
+CONCEPT
+classes

@@ -1,0 +1,38 @@
+QUESTION
+Create a Rust function that takes two integers as parameters and returns their sum. The function should be called 'add_numbers' and the main function should demonstrate its usage.
+
+BUGGY_CODE
+fn add_numbers(a: i32, b: i32) -> i32 {
+    a - b
+}
+
+fn main() {
+    let x = 5;
+    let y = 3;
+    let result = add_numbers(x, y);
+    println!("The sum is: {}", result);
+}
+
+EXPECTED_OUTPUT
+The sum is: 8
+
+SOLUTION
+fn add_numbers(a: i32, b: i32) -> i32 {
+    a + b
+}
+
+fn main() {
+    let x = 5;
+    let y = 3;
+    let result = add_numbers(x, y);
+    println!("The sum is: {}", result);
+}
+
+HINT1
+Check the operation inside the add_numbers function. Are you really adding the numbers?
+
+HINT2
+The function should return a + b, not a - b. Make sure you're using the correct arithmetic operator.
+
+CONCEPT
+functions

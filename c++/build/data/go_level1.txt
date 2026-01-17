@@ -1,0 +1,56 @@
+QUESTION
+Write a Go program that calculates the area of a rectangle. The program should ask the user for length and width, then calculate and display the area.
+
+BUGGY_CODE
+package main
+
+import "fmt"
+
+func main() {
+    var length, width float
+    
+    fmt.Print("Enter length: ")
+    fmt.Scanln(&length)
+    
+    fmt.Print("Enter width: ")
+    fmt.Scanln(&width)
+    
+    // Calculate area
+    area := length + width
+    
+    fmt.Printf("The area of the rectangle is: %.2f\n", area)
+}
+
+EXPECTED_OUTPUT
+Enter length: 5
+Enter width: 3
+The area of the rectangle is: 15.00
+
+SOLUTION
+package main
+
+import "fmt"
+
+func main() {
+    var length, width float
+    
+    fmt.Print("Enter length: ")
+    fmt.Scanln(&length)
+    
+    fmt.Print("Enter width: ")
+    fmt.Scanln(&width)
+    
+    // Calculate area
+    area := length * width
+    
+    fmt.Printf("The area of the rectangle is: %.2f\n", area)
+}
+
+HINT1
+Remember that the area of a rectangle is calculated by multiplying length by width, not adding them.
+
+HINT2
+The formula for rectangle area is: Area = Length × Width. Check your calculation operator.
+
+CONCEPT
+variables

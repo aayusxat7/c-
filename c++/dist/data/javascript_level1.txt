@@ -1,0 +1,34 @@
+QUESTION
+Write a JavaScript program that calculates the area of a rectangle. The program should ask the user for length and width, then calculate and display the area.
+
+BUGGY_CODE
+let length = parseFloat(prompt("Enter length: "));
+let width = parseFloat(prompt("Enter width: "));
+
+// Calculate area
+let area = length + width;
+
+console.log(`The area of the rectangle is: ${area}`);
+
+EXPECTED_OUTPUT
+Enter length: 5
+Enter width: 3
+The area of the rectangle is: 15
+
+SOLUTION
+let length = parseFloat(prompt("Enter length: "));
+let width = parseFloat(prompt("Enter width: "));
+
+// Calculate area
+let area = length * width;
+
+console.log(`The area of the rectangle is: ${area}`);
+
+HINT1
+Remember that the area of a rectangle is calculated by multiplying length by width, not adding them.
+
+HINT2
+The formula for rectangle area is: Area = Length × Width. Check your calculation operator.
+
+CONCEPT
+variables

@@ -1,0 +1,44 @@
+QUESTION
+Create a JavaScript program that demonstrates promises. Create a function that returns a promise which resolves after 2 seconds with a message, and demonstrate its usage with async/await.
+
+BUGGY_CODE
+function getMessage() {
+    return new Promise((resolve) => {
+        setTimeout(() => {
+            resolve("Hello from promise!");
+        }, 2000);
+    });
+}
+
+// Missing await keyword
+let message = getMessage();
+console.log(message);
+
+EXPECTED_OUTPUT
+(after 2 seconds)
+Hello from promise!
+
+SOLUTION
+async function main() {
+    function getMessage() {
+        return new Promise((resolve) => {
+            setTimeout(() => {
+                resolve("Hello from promise!");
+            }, 2000);
+        });
+    }
+    
+    let message = await getMessage();
+    console.log(message);
+}
+
+main();
+
+HINT1
+When working with promises and async/await, you need to properly handle the asynchronous operation.
+
+HINT2
+Use the 'await' keyword to wait for the promise to resolve, and make the calling function 'async'.
+
+CONCEPT
+promises

@@ -1,0 +1,44 @@
+QUESTION
+Create a C++ function that takes two integers as parameters and returns their sum. The function should be called 'addNumbers' and the main program should demonstrate its usage.
+
+BUGGY_CODE
+#include <iostream>
+using namespace std;
+
+int addNumbers(int a, int b) {
+    return a - b;
+}
+
+int main() {
+    int x = 5, y = 3;
+    int result = addNumbers(x, y);
+    cout << "The sum is: " << result << endl;
+    return 0;
+}
+
+EXPECTED_OUTPUT
+The sum is: 8
+
+SOLUTION
+#include <iostream>
+using namespace std;
+
+int addNumbers(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    int x = 5, y = 3;
+    int result = addNumbers(x, y);
+    cout << "The sum is: " << result << endl;
+    return 0;
+}
+
+HINT1
+Check the operation inside the addNumbers function. Are you really adding the numbers?
+
+HINT2
+The function should return a + b, not a - b. Make sure you're using the correct arithmetic operator.
+
+CONCEPT
+functions

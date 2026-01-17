@@ -1,0 +1,83 @@
+QUESTION
+Write a Swift program that demonstrates protocols. Create a protocol called 'Drawable' with a method 'draw()', create two structs 'Circle' and 'Square' that conform to this protocol, and demonstrate polymorphism.
+
+BUGGY_CODE
+protocol Drawable {
+    func draw()
+}
+
+struct Circle: Drawable {
+    let radius: Double
+    
+    init(radius: Double) {
+        self.radius = radius
+    }
+    
+    func draw() {
+        print("Drawing a circle with radius \(radius)")
+    }
+}
+
+struct Square: Drawable {
+    let side: Double
+    
+    init(side: Double) {
+        self.side = side
+    }
+    
+    // Missing draw method implementation
+}
+
+let shapes: [Drawable] = [Circle(radius: 5), Square(side: 4)]
+
+for shape in shapes {
+    shape.draw()
+}
+
+EXPECTED_OUTPUT
+Drawing a circle with radius 5.0
+Drawing a square with side 4.0
+
+SOLUTION
+protocol Drawable {
+    func draw()
+}
+
+struct Circle: Drawable {
+    let radius: Double
+    
+    init(radius: Double) {
+        self.radius = radius
+    }
+    
+    func draw() {
+        print("Drawing a circle with radius \(radius)")
+    }
+}
+
+struct Square: Drawable {
+    let side: Double
+    
+    init(side: Double) {
+        self.side = side
+    }
+    
+    func draw() {
+        print("Drawing a square with side \(side)")
+    }
+}
+
+let shapes: [Drawable] = [Circle(radius: 5), Square(side: 4)]
+
+for shape in shapes {
+    shape.draw()
+}
+
+HINT1
+When a type conforms to a protocol, it must provide implementations for all protocol requirements.
+
+HINT2
+The Square struct is missing the implementation of the draw() method required by the Drawable protocol.
+
+CONCEPT
+protocols

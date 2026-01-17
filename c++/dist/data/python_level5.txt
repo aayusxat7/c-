@@ -1,0 +1,38 @@
+QUESTION
+Write a Python program that demonstrates list operations. Create a list of fruits, add two more fruits, remove one fruit, and print the final list.
+
+BUGGY_CODE
+fruits = ["apple", "banana", "orange"]
+
+# Add fruits
+fruits.append("grape")
+fruits.add("mango")  # Wrong method
+
+# Remove fruit
+fruits.remove("banana")
+
+print("Final fruits list:", fruits)
+
+EXPECTED_OUTPUT
+Final fruits list: ['apple', 'orange', 'grape', 'mango']
+
+SOLUTION
+fruits = ["apple", "banana", "orange"]
+
+# Add fruits
+fruits.append("grape")
+fruits.append("mango")
+
+# Remove fruit
+fruits.remove("banana")
+
+print("Final fruits list:", fruits)
+
+HINT1
+Check the method used to add an item to the list in Python.
+
+HINT2
+The correct method to add an item to a Python list is append(), not add().
+
+CONCEPT
+lists

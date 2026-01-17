@@ -1,0 +1,57 @@
+QUESTION
+Write a C++ program that uses pointers to swap the values of two integers. The program should demonstrate pass-by-reference using pointers.
+
+BUGGY_CODE
+#include <iostream>
+using namespace std;
+
+void swap(int *a, int *b) {
+    int temp = *a;
+    *a = *b;
+    // Missing the assignment for *b
+}
+
+int main() {
+    int x = 5, y = 10;
+    
+    cout << "Before swap: x = " << x << ", y = " << y << endl;
+    
+    swap(&x, &y);
+    
+    cout << "After swap: x = " << x << ", y = " << y << endl;
+    return 0;
+}
+
+EXPECTED_OUTPUT
+Before swap: x = 5, y = 10
+After swap: x = 10, y = 5
+
+SOLUTION
+#include <iostream>
+using namespace std;
+
+void swap(int *a, int *b) {
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+}
+
+int main() {
+    int x = 5, y = 10;
+    
+    cout << "Before swap: x = " << x << ", y = " << y << endl;
+    
+    swap(&x, &y);
+    
+    cout << "After swap: x = " << x << ", y = " << y << endl;
+    return 0;
+}
+
+HINT1
+The swap function needs to complete the exchange of values between the two pointers.
+
+HINT2
+You're missing the assignment *b = temp; to complete the swap operation.
+
+CONCEPT
+pointers

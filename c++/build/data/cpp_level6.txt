@@ -1,0 +1,54 @@
+QUESTION
+Create a C++ program that uses templates to create a generic function that finds the maximum of two values. The function should work with integers, doubles, and strings.
+
+BUGGY_CODE
+#include <iostream>
+#include <string>
+using namespace std;
+
+template <typename T>
+T findMax(T a, T b) {
+    if (a > b) {
+        return a;
+    } else {
+        return b;
+    }
+}
+
+int main() {
+    cout << "Max of 5 and 10: " << findMax(5, 10) << endl;
+    cout << "Max of 3.5 and 2.7: " << findMax(3.5, 2.7) << endl;
+    cout << "Max of apple and banana: " << findMax("apple", "banana") << endl;
+    return 0;
+}
+
+EXPECTED_OUTPUT
+Max of 5 and 10: 10
+Max of 3.5 and 2.7: 3.5
+Max of apple and banana: banana
+
+SOLUTION
+#include <iostream>
+#include <string>
+using namespace std;
+
+template <typename T>
+T findMax(T a, T b) {
+    return (a > b) ? a : b;
+}
+
+int main() {
+    cout << "Max of 5 and 10: " << findMax(5, 10) << endl;
+    cout << "Max of 3.5 and 2.7: " << findMax(3.5, 2.7) << endl;
+    cout << "Max of apple and banana: " << findMax("apple", "banana") << endl;
+    return 0;
+}
+
+HINT1
+Templates allow you to write generic code that works with multiple data types.
+
+HINT2
+You can simplify the function using the ternary operator: (condition) ? value_if_true : value_if_false
+
+CONCEPT
+templates

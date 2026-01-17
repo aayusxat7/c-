@@ -1,0 +1,56 @@
+QUESTION
+Create a Python class called 'Student' with name and age as private attributes. Include methods to set and get these values, and demonstrate the class usage.
+
+BUGGY_CODE
+class Student:
+    def __init__(self):
+        self.name = ""
+        self.age = 0
+    
+    def set_name(self, name):
+        self.name = name
+    
+    def set_age(self, age):
+        self.age = age
+
+student = Student()
+student.set_name("John")
+student.set_age(20)
+
+print(f"Student: {student.name}, Age: {student.age}")
+
+EXPECTED_OUTPUT
+Student: John, Age: 20
+
+SOLUTION
+class Student:
+    def __init__(self):
+        self.__name = ""
+        self.__age = 0
+    
+    def set_name(self, name):
+        self.__name = name
+    
+    def set_age(self, age):
+        self.__age = age
+    
+    def get_name(self):
+        return self.__name
+    
+    def get_age(self):
+        return self.__age
+
+student = Student()
+student.set_name("John")
+student.set_age(20)
+
+print(f"Student: {student.get_name()}, Age: {student.get_age()}")
+
+HINT1
+In Python, use double underscore (__) to make attributes private.
+
+HINT2
+Create getter methods to access private attributes from outside the class.
+
+CONCEPT
+classes

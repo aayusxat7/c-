@@ -1,0 +1,34 @@
+QUESTION
+Create a Swift function that takes two integers as parameters and returns their sum. The function should be called 'addNumbers' and demonstrate its usage.
+
+BUGGY_CODE
+func addNumbers(_ a: Int, _ b: Int) -> Int {
+    return a - b
+}
+
+let x = 5
+let y = 3
+let result = addNumbers(x, y)
+print("The sum is: \(result)")
+
+EXPECTED_OUTPUT
+The sum is: 8
+
+SOLUTION
+func addNumbers(_ a: Int, _ b: Int) -> Int {
+    return a + b
+}
+
+let x = 5
+let y = 3
+let result = addNumbers(x, y)
+print("The sum is: \(result)")
+
+HINT1
+Check the operation inside the addNumbers function. Are you really adding the numbers?
+
+HINT2
+The function should return a + b, not a - b. Make sure you're using the correct arithmetic operator.
+
+CONCEPT
+functions

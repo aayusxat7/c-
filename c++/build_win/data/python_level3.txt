@@ -1,0 +1,31 @@
+QUESTION
+Write a Python program that uses a for loop to print numbers from 1 to 10. Each number should be printed on a new line.
+
+BUGGY_CODE
+for i in range(1, 11):
+    print(i - 1)
+
+EXPECTED_OUTPUT
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+SOLUTION
+for i in range(1, 11):
+    print(i)
+
+HINT1
+Pay attention to what you're printing inside the loop. Are you printing the correct value?
+
+HINT2
+You should print the loop variable i directly, not i - 1.
+
+CONCEPT
+loops

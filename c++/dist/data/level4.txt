@@ -1,0 +1,30 @@
+[QUESTION]
+This function should return the square of a number, but it's not working correctly for input 5.
+
+[BUGGY_CODE]
+int square(int num) {
+    return num * 2;
+}
+
+int result = square(5);
+cout << result;
+
+[EXPECTED_OUTPUT]
+25
+
+[SOLUTION]
+int square(int num) {
+    return num * num;
+}
+
+int result = square(5);
+cout << result;
+
+[HINT1]
+Check the calculation inside the square function.
+
+[HINT2]
+To square a number, multiply it by itself, not by 2.
+
+[CONCEPT]
+Incorrect mathematical formula

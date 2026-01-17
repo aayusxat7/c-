@@ -1,0 +1,56 @@
+QUESTION
+Create a Rust struct called 'Student' with name and age fields. Include a method called 'introduce' that returns a greeting string, and demonstrate its usage.
+
+BUGGY_CODE
+struct Student {
+    name: String,
+    age: i32,
+}
+
+impl Student {
+    fn introduce(&self) -> String {
+        format!("Hi, I'm {} and I'm {} years old.", self.name, self.age)
+    }
+}
+
+fn main() {
+    let student = Student {
+        name: String::from("John"),
+        age: 20,
+    };
+    
+    println!("{}", student.introduce());
+}
+
+EXPECTED_OUTPUT
+Hi, I'm John and I'm 20 years old.
+
+SOLUTION
+struct Student {
+    name: String,
+    age: i32,
+}
+
+impl Student {
+    fn introduce(&self) -> String {
+        format!("Hi, I'm {} and I'm {} years old.", self.name, self.age)
+    }
+}
+
+fn main() {
+    let student = Student {
+        name: String::from("John"),
+        age: 20,
+    };
+    
+    println!("{}", student.introduce());
+}
+
+HINT1
+The code looks correct for Rust struct methods. Check if there are any syntax issues.
+
+HINT2
+This might be a trick question - the code should work as written. Rust struct methods use &self correctly.
+
+CONCEPT
+structs

@@ -1,0 +1,52 @@
+QUESTION
+Write a C# program that calculates the area of a rectangle. The program should ask the user for length and width, then calculate and display the area.
+
+BUGGY_CODE
+using System;
+
+class RectangleArea {
+    static void Main() {
+        Console.Write("Enter length: ");
+        double length = Convert.ToDouble(Console.ReadLine());
+        
+        Console.Write("Enter width: ");
+        double width = Convert.ToDouble(Console.ReadLine());
+        
+        // Calculate area
+        double area = length + width;
+        
+        Console.WriteLine($"The area of the rectangle is: {area}");
+    }
+}
+
+EXPECTED_OUTPUT
+Enter length: 5
+Enter width: 3
+The area of the rectangle is: 15
+
+SOLUTION
+using System;
+
+class RectangleArea {
+    static void Main() {
+        Console.Write("Enter length: ");
+        double length = Convert.ToDouble(Console.ReadLine());
+        
+        Console.Write("Enter width: ");
+        double width = Convert.ToDouble(Console.ReadLine());
+        
+        // Calculate area
+        double area = length * width;
+        
+        Console.WriteLine($"The area of the rectangle is: {area}");
+    }
+}
+
+HINT1
+Remember that the area of a rectangle is calculated by multiplying length by width, not adding them.
+
+HINT2
+The formula for rectangle area is: Area = Length × Width. Check your calculation operator.
+
+CONCEPT
+variables

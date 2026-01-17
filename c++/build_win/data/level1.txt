@@ -1,0 +1,24 @@
+[QUESTION]
+This code should print 15 but does not work. Can you fix it?
+
+[BUGGY_CODE]
+int a = 5
+int b = 10;
+cout << a + b;
+
+[EXPECTED_OUTPUT]
+15
+
+[SOLUTION]
+int a = 5;
+int b = 10;
+cout << a + b;
+
+[HINT1]
+Check punctuation at end of lines.
+
+[HINT2]
+C++ statements often end with semicolons.
+
+[CONCEPT]
+Missing semicolon

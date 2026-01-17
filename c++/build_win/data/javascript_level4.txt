@@ -1,0 +1,36 @@
+QUESTION
+Create a JavaScript object called 'student' with name and age properties. Add a method called 'introduce' that returns a greeting string, and demonstrate its usage.
+
+BUGGY_CODE
+let student = {
+    name: "John",
+    age: 20,
+    introduce: function() {
+        return "Hi, I'm " + this.name + " and I'm " + this.age + " years old."
+    }
+};
+
+console.log(student.introduce);
+
+EXPECTED_OUTPUT
+Hi, I'm John and I'm 20 years old.
+
+SOLUTION
+let student = {
+    name: "John",
+    age: 20,
+    introduce: function() {
+        return "Hi, I'm " + this.name + " and I'm " + this.age + " years old.";
+    }
+};
+
+console.log(student.introduce());
+
+HINT1
+Check how you're calling the introduce method.
+
+HINT2
+To call a method of an object, use parentheses: student.introduce()
+
+CONCEPT
+objects

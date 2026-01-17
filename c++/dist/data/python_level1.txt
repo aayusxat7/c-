@@ -1,0 +1,20 @@
+QUESTION
+Fix the Python program to print "Hello World" to the console. There is a typo in the function name.
+
+BUGGY_CODE
+prnt("Hello World")
+
+EXPECTED_OUTPUT
+Hello World
+
+SOLUTION
+print("Hello World")
+
+HINT1
+Python uses the 'print' function to output text. Check for any typos.
+
+HINT2
+The function name should be 'print', not 'prnt'.
+
+CONCEPT
+syntax

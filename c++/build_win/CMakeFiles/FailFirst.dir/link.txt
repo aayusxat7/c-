@@ -1,0 +1,3 @@
+/usr/bin/cmake -E rm -f CMakeFiles/FailFirst.dir/objects.a
+/usr/bin/x86_64-w64-mingw32-ar qc CMakeFiles/FailFirst.dir/objects.a @CMakeFiles/FailFirst.dir/objects1.rsp
+/usr/bin/x86_64-w64-mingw32-g++ -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles/FailFirst.dir/objects.a -Wl,--no-whole-archive -o FailFirst.exe -Wl,--out-implib,libFailFirst.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/FailFirst.dir/linkLibs.rsp

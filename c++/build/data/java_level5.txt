@@ -1,0 +1,91 @@
+QUESTION
+Write a Java program that demonstrates interfaces. Create an interface called 'Drawable' with a method 'draw()', create two classes 'Circle' and 'Square' that implement this interface, and demonstrate polymorphism.
+
+BUGGY_CODE
+interface Drawable {
+    void draw();
+}
+
+class Circle implements Drawable {
+    private double radius;
+    
+    public Circle(double radius) {
+        this.radius = radius;
+    }
+    
+    public void draw() {
+        System.out.println("Drawing a circle with radius " + radius);
+    }
+}
+
+class Square implements Drawable {
+    private double side;
+    
+    public Square(double side) {
+        this.side = side;
+    }
+    
+    // Missing draw method implementation
+}
+
+public class InterfaceDemo {
+    public static void main(String[] args) {
+        Drawable[] shapes = {new Circle(5), new Square(4)};
+        
+        for (Drawable shape : shapes) {
+            shape.draw();
+        }
+    }
+}
+
+EXPECTED_OUTPUT
+Drawing a circle with radius 5.0
+Drawing a square with side 4.0
+
+SOLUTION
+interface Drawable {
+    void draw();
+}
+
+class Circle implements Drawable {
+    private double radius;
+    
+    public Circle(double radius) {
+        this.radius = radius;
+    }
+    
+    public void draw() {
+        System.out.println("Drawing a circle with radius " + radius);
+    }
+}
+
+class Square implements Drawable {
+    private double side;
+    
+    public Square(double side) {
+        this.side = side;
+    }
+    
+    public void draw() {
+        System.out.println("Drawing a square with side " + side);
+    }
+}
+
+public class InterfaceDemo {
+    public static void main(String[] args) {
+        Drawable[] shapes = {new Circle(5), new Square(4)};
+        
+        for (Drawable shape : shapes) {
+            shape.draw();
+        }
+    }
+}
+
+HINT1
+When a class implements an interface, it must provide implementations for all interface methods.
+
+HINT2
+The Square class is missing the implementation of the draw() method required by the Drawable interface.
+
+CONCEPT
+interfaces

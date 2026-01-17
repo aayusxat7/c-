@@ -1,0 +1,44 @@
+QUESTION
+Create a C# method that takes two integers as parameters and returns their sum. The method should be called 'AddNumbers' and the Main method should demonstrate its usage.
+
+BUGGY_CODE
+using System;
+
+class Calculator {
+    public static int AddNumbers(int a, int b) {
+        return a - b;
+    }
+    
+    static void Main() {
+        int x = 5, y = 3;
+        int result = AddNumbers(x, y);
+        Console.WriteLine($"The sum is: {result}");
+    }
+}
+
+EXPECTED_OUTPUT
+The sum is: 8
+
+SOLUTION
+using System;
+
+class Calculator {
+    public static int AddNumbers(int a, int b) {
+        return a + b;
+    }
+    
+    static void Main() {
+        int x = 5, y = 3;
+        int result = AddNumbers(x, y);
+        Console.WriteLine($"The sum is: {result}");
+    }
+}
+
+HINT1
+Check the operation inside the AddNumbers method. Are you really adding the numbers?
+
+HINT2
+The method should return a + b, not a - b. Make sure you're using the correct arithmetic operator.
+
+CONCEPT
+methods

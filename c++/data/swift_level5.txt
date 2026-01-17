@@ -1,0 +1,42 @@
+QUESTION
+Write a Swift program that demonstrates arrays. Create an array of strings, add two more strings, remove one string, and print the final array.
+
+BUGGY_CODE
+var fruits = ["apple", "banana", "orange"]
+
+// Add fruits
+fruits.append("grape")
+fruits.add("mango")  // Wrong method
+
+// Remove fruit
+if let index = fruits.firstIndex(of: "banana") {
+    fruits.remove(at: index)
+}
+
+print("Final fruits array: \(fruits)")
+
+EXPECTED_OUTPUT
+Final fruits array: ["apple", "orange", "grape", "mango"]
+
+SOLUTION
+var fruits = ["apple", "banana", "orange"]
+
+// Add fruits
+fruits.append("grape")
+fruits.append("mango")
+
+// Remove fruit
+if let index = fruits.firstIndex(of: "banana") {
+    fruits.remove(at: index)
+}
+
+print("Final fruits array: \(fruits)")
+
+HINT1
+Check the method used to add an item to a Swift array.
+
+HINT2
+The correct method to add an item to a Swift array is append(), not add().
+
+CONCEPT
+arrays

@@ -1,0 +1,80 @@
+QUESTION
+Create a C# class called 'Student' with Name and Age as properties. Include validation in the setter methods, and demonstrate the class usage.
+
+BUGGY_CODE
+using System;
+
+class Student {
+    private string name;
+    private int age;
+    
+    public string Name {
+        get { return name; }
+        set { name = value; }
+    }
+    
+    public int Age {
+        get { return age; }
+        set { age = value; }
+    }
+}
+
+class Program {
+    static void Main() {
+        Student student = new Student();
+        student.Name = "John";
+        student.Age = 20;
+        
+        Console.WriteLine($"Student: {student.Name}, Age: {student.Age}");
+    }
+}
+
+EXPECTED_OUTPUT
+Student: John, Age: 20
+
+SOLUTION
+using System;
+
+class Student {
+    private string name;
+    private int age;
+    
+    public string Name {
+        get { return name; }
+        set { 
+            if (!string.IsNullOrEmpty(value)) {
+                throw new ArgumentException("Name cannot be empty");
+            }
+            name = value; 
+        }
+    }
+    
+    public int Age {
+        get { return age; }
+        set { 
+            if (value < 0 || value > 150) {
+                throw new ArgumentException("Age must be between 0 and 150");
+            }
+            age = value; 
+        }
+    }
+}
+
+class Program {
+    static void Main() {
+        Student student = new Student();
+        student.Name = "John";
+        student.Age = 20;
+        
+        Console.WriteLine($"Student: {student.Name}, Age: {student.Age}");
+    }
+}
+
+HINT1
+Properties in C# should include validation logic to ensure data integrity.
+
+HINT2
+Add validation in the setter methods to check for empty names and invalid age ranges.
+
+CONCEPT
+properties

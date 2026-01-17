@@ -1,0 +1,79 @@
+QUESTION
+Create a C++ program that defines a simple 'Student' class with name and age as private members. Include public methods to set and get these values, and demonstrate the class usage in main().
+
+BUGGY_CODE
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Student {
+public:
+    string name;
+    int age;
+    
+    void setName(string n) {
+        name = n;
+    }
+    
+    void setAge(int a) {
+        age = a;
+    }
+};
+
+int main() {
+    Student student;
+    student.setName("John");
+    student.setAge(20);
+    
+    cout << "Student: " << student.name << ", Age: " << student.age << endl;
+    return 0;
+}
+
+EXPECTED_OUTPUT
+Student: John, Age: 20
+
+SOLUTION
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Student {
+private:
+    string name;
+    int age;
+    
+public:
+    void setName(string n) {
+        name = n;
+    }
+    
+    void setAge(int a) {
+        age = a;
+    }
+    
+    string getName() {
+        return name;
+    }
+    
+    int getAge() {
+        return age;
+    }
+};
+
+int main() {
+    Student student;
+    student.setName("John");
+    student.setAge(20);
+    
+    cout << "Student: " << student.getName() << ", Age: " << student.getAge() << endl;
+    return 0;
+}
+
+HINT1
+The class should follow encapsulation principles. Check the access specifiers for your member variables.
+
+HINT2
+Make the member variables private and create public getter methods to access them from outside the class.
+
+CONCEPT
+classes

@@ -1,0 +1,45 @@
+QUESTION
+Write a C# program that uses a for loop to print numbers from 1 to 10. Each number should be printed on a new line.
+
+BUGGY_CODE
+using System;
+
+class NumberPrinter {
+    static void Main() {
+        for (int i = 1; i <= 10; i--) {
+            Console.WriteLine(i);
+        }
+    }
+}
+
+EXPECTED_OUTPUT
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+SOLUTION
+using System;
+
+class NumberPrinter {
+    static void Main() {
+        for (int i = 1; i <= 10; i++) {
+            Console.WriteLine(i);
+        }
+    }
+}
+
+HINT1
+Pay attention to the loop condition and increment/decrement operation.
+
+HINT2
+The loop should increment (i++) not decrement (i--) to count from 1 to 10.
+
+CONCEPT
+loops

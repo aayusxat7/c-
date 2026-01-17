@@ -1,0 +1,50 @@
+QUESTION
+Create a Swift class called 'Student' with name and age properties. Include a method called 'introduce' that returns a greeting string, and demonstrate its usage.
+
+BUGGY_CODE
+class Student {
+    var name: String
+    var age: Int
+    
+    init(name: String, age: Int) {
+        self.name = name
+        self.age = age
+    }
+    
+    func introduce() -> String {
+        return "Hi, I'm \(self.name) and I'm \(self.age) years old."
+    }
+}
+
+let student = Student(name: "John", age: 20)
+print(student.introduce())
+
+EXPECTED_OUTPUT
+Hi, I'm John and I'm 20 years old.
+
+SOLUTION
+class Student {
+    var name: String
+    var age: Int
+    
+    init(name: String, age: Int) {
+        self.name = name
+        self.age = age
+    }
+    
+    func introduce() -> String {
+        return "Hi, I'm \(self.name) and I'm \(self.age) years old."
+    }
+}
+
+let student = Student(name: "John", age: 20)
+print(student.introduce())
+
+HINT1
+The code looks correct for Swift classes. Check if there are any syntax issues.
+
+HINT2
+This might be a trick question - the code should work as written. Swift class properties and methods are correctly implemented.
+
+CONCEPT
+classes

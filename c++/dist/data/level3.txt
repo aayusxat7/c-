@@ -1,0 +1,26 @@
+[QUESTION]
+This code should calculate and print the sum of two numbers (25), but it has a logical error.
+
+[BUGGY_CODE]
+int x = 10;
+int y = 15;
+int sum = x - y;
+cout << "Sum: " << sum;
+
+[EXPECTED_OUTPUT]
+Sum: 25
+
+[SOLUTION]
+int x = 10;
+int y = 15;
+int sum = x + y;
+cout << "Sum: " << sum;
+
+[HINT1]
+Look at the arithmetic operation being performed.
+
+[HINT2]
+To calculate a sum, you should use the addition operator (+), not subtraction (-).
+
+[CONCEPT]
+Wrong arithmetic operator

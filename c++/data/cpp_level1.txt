@@ -1,0 +1,32 @@
+QUESTION
+Fix the C++ program to print "Hello World" to the console. There is a small syntax error.
+
+BUGGY_CODE
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hello World" << endl
+    return 0;
+}
+
+EXPECTED_OUTPUT
+Hello World
+
+SOLUTION
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hello World" << endl;
+    return 0;
+}
+
+HINT1
+Check the end of the line where "Hello World" is printed. Every statement in C++ must end with a semicolon.
+
+HINT2
+Add a semicolon (;) at the end of the cout line.
+
+CONCEPT
+syntax

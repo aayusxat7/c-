@@ -1,0 +1,32 @@
+[QUESTION]
+This program should print "Hello World" but it's not working. Fix the code.
+
+[BUGGY_CODE]
+include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hello World" << endl
+    return 0;
+}
+
+[EXPECTED_OUTPUT]
+Hello World
+
+[SOLUTION]
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hello World" << endl;
+    return 0;
+}
+
+[HINT1]
+Check the include directive and statement endings.
+
+[HINT2]
+Preprocessor directives start with # and statements end with semicolons.
+
+[CONCEPT]
+Missing include directive and semicolon

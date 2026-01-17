@@ -1,0 +1,56 @@
+QUESTION
+Write a Java program that demonstrates inheritance. Create a base class called 'Animal' with a method 'makeSound()', create a derived class called 'Dog' that overrides this method, and demonstrate the usage.
+
+BUGGY_CODE
+class Animal {
+    public void makeSound() {
+        System.out.println("Animal makes a sound");
+    }
+}
+
+class Dog extends Animal {
+    // Missing @Override annotation and incorrect method signature
+    public void makesound() {
+        System.out.println("Dog barks");
+    }
+}
+
+public class InheritanceDemo {
+    public static void main(String[] args) {
+        Animal myDog = new Dog();
+        myDog.makeSound();
+    }
+}
+
+EXPECTED_OUTPUT
+Dog barks
+
+SOLUTION
+class Animal {
+    public void makeSound() {
+        System.out.println("Animal makes a sound");
+    }
+}
+
+class Dog extends Animal {
+    @Override
+    public void makeSound() {
+        System.out.println("Dog barks");
+    }
+}
+
+public class InheritanceDemo {
+    public static void main(String[] args) {
+        Animal myDog = new Dog();
+        myDog.makeSound();
+    }
+}
+
+HINT1
+When overriding a method in a subclass, the method signature must exactly match the parent class method.
+
+HINT2
+Use the @Override annotation to indicate you're intentionally overriding a method, and ensure the method name matches exactly.
+
+CONCEPT
+inheritance

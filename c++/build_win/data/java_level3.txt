@@ -1,0 +1,41 @@
+QUESTION
+Write a Java program that uses a for loop to print numbers from 1 to 10. Each number should be printed on a new line.
+
+BUGGY_CODE
+public class NumberPrinter {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 10; i--) {
+            System.out.println(i);
+        }
+    }
+}
+
+EXPECTED_OUTPUT
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+SOLUTION
+public class NumberPrinter {
+    public static void main(String[] args) {
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(i);
+        }
+    }
+}
+
+HINT1
+Pay attention to the loop condition and increment/decrement operation.
+
+HINT2
+The loop should increment (i++) not decrement (i--) to count from 1 to 10.
+
+CONCEPT
+loops

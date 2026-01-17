@@ -1,0 +1,32 @@
+QUESTION
+Create a Python function that takes two integers as parameters and returns their sum. The function should be called 'add_numbers' and the main program should demonstrate its usage.
+
+BUGGY_CODE
+def add_numbers(a, b):
+    return a - b
+
+x = 5
+y = 3
+result = add_numbers(x, y)
+print(f"The sum is: {result}")
+
+EXPECTED_OUTPUT
+The sum is: 8
+
+SOLUTION
+def add_numbers(a, b):
+    return a + b
+
+x = 5
+y = 3
+result = add_numbers(x, y)
+print(f"The sum is: {result}")
+
+HINT1
+Check the operation inside the add_numbers function. Are you really adding the numbers?
+
+HINT2
+The function should return a + b, not a - b. Make sure you're using the correct arithmetic operator.
+
+CONCEPT
+functions

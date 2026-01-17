@@ -1,0 +1,67 @@
+QUESTION
+Write a C# program that demonstrates delegates. Create a delegate called 'CalculatorDelegate', create methods that match the delegate signature, and demonstrate multicast delegate usage.
+
+BUGGY_CODE
+using System;
+
+delegate int CalculatorDelegate(int a, int b);
+
+class DelegateDemo {
+    static int Add(int a, int b) {
+        return a + b;
+    }
+    
+    static int Multiply(int a, int b) {
+        return a * b;
+    }
+    
+    static void Main() {
+        CalculatorDelegate calc = Add;
+        calc += Multiply;  // This creates a multicast delegate
+        
+        int result = calc(5, 3);
+        Console.WriteLine($"Result: {result}");
+    }
+}
+
+EXPECTED_OUTPUT
+Result: 8
+
+SOLUTION
+using System;
+
+delegate int CalculatorDelegate(int a, int b);
+
+class DelegateDemo {
+    static int Add(int a, int b) {
+        return a + b;
+    }
+    
+    static int Multiply(int a, int b) {
+        return a * b;
+    }
+    
+    static void Main() {
+        CalculatorDelegate calc = Add;
+        
+        // Call single delegate
+        int sumResult = calc(5, 3);
+        Console.WriteLine($"Sum: {sumResult}");
+        
+        // Create multicast delegate
+        calc += Multiply;
+        
+        // This will call both methods, but only return the last one's result
+        int multiResult = calc(5, 3);
+        Console.WriteLine($"Multiply result (last called): {multiResult}");
+    }
+}
+
+HINT1
+When you create a multicast delegate with +=, it calls all methods but only returns the last method's result.
+
+HINT2
+For demonstration purposes, you might want to test delegates separately to see both results clearly.
+
+CONCEPT
+delegates

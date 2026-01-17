@@ -1,0 +1,40 @@
+QUESTION
+Create a Java method that takes two integers as parameters and returns their sum. The method should be called 'addNumbers' and the main program should demonstrate its usage.
+
+BUGGY_CODE
+public class Calculator {
+    public static int addNumbers(int a, int b) {
+        return a - b;
+    }
+    
+    public static void main(String[] args) {
+        int x = 5, y = 3;
+        int result = addNumbers(x, y);
+        System.out.println("The sum is: " + result);
+    }
+}
+
+EXPECTED_OUTPUT
+The sum is: 8
+
+SOLUTION
+public class Calculator {
+    public static int addNumbers(int a, int b) {
+        return a + b;
+    }
+    
+    public static void main(String[] args) {
+        int x = 5, y = 3;
+        int result = addNumbers(x, y);
+        System.out.println("The sum is: " + result);
+    }
+}
+
+HINT1
+Check the operation inside the addNumbers method. Are you really adding the numbers?
+
+HINT2
+The method should return a + b, not a - b. Make sure you're using the correct arithmetic operator.
+
+CONCEPT
+methods

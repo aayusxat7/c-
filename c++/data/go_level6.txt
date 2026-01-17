@@ -1,0 +1,61 @@
+QUESTION
+Write a Go program that demonstrates goroutines and channels. Create a goroutine that sends numbers to a channel, and the main function should receive and print them.
+
+BUGGY_CODE
+package main
+
+import "fmt"
+
+func producer(ch chan int) {
+    for i := 1; i <= 5; i++ {
+        ch <- i
+    }
+    close(ch)  // Missing this line
+}
+
+func main() {
+    ch := make(chan int)
+    
+    go producer(ch)
+    
+    // Missing range over channel
+    fmt.Println("Received:", <-ch)
+}
+
+EXPECTED_OUTPUT
+Received: 1
+Received: 2
+Received: 3
+Received: 4
+Received: 5
+
+SOLUTION
+package main
+
+import "fmt"
+
+func producer(ch chan int) {
+    for i := 1; i <= 5; i++ {
+        ch <- i
+    }
+    close(ch)
+}
+
+func main() {
+    ch := make(chan int)
+    
+    go producer(ch)
+    
+    for value := range ch {
+        fmt.Println("Received:", value)
+    }
+}
+
+HINT1
+When using channels with goroutines, you need to properly receive all values sent to the channel.
+
+HINT2
+Use a for range loop to receive all values from the channel until it's closed.
+
+CONCEPT
+goroutines

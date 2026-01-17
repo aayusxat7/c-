@@ -1,0 +1,33 @@
+QUESTION
+Write a Swift program that uses a for loop to print numbers from 1 to 10. Each number should be printed on a new line.
+
+BUGGY_CODE
+for i in (1...10).reversed() {
+    print(i)
+}
+
+EXPECTED_OUTPUT
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+SOLUTION
+for i in 1...10 {
+    print(i)
+}
+
+HINT1
+Pay attention to the range you're creating. Are you iterating in the correct direction?
+
+HINT2
+Use 1...10 for a range from 1 to 10, without .reversed().
+
+CONCEPT
+loops
