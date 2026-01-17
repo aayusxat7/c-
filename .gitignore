@@ -1,0 +1,4 @@
+c++/qt6_win/
+*.exe
+*.a
+*.dll
